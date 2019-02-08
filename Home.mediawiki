@@ -1,0 +1,35 @@
+# Curiosidades sobre la extracción de información de Whatsapp 
+## Estrucutra de carpetas
+La carpeta "pública" de WhatsApp tiene la suigiuiente estructura:
+"WhatsApp" ¬ 
+            |- ".Shared" - Contiene archivos a compartir, como exportaciones de chats.
+            |- ".trash" - (Desconocido). Quizás guarde archivos eliminados de forma temporal.
+            |- "Backups" - Copias de seguridad de configuraciones??
+            |- "Databases" - Copia de "msgstore.db.cryptNN" y hasta 6 anteriores en dias.
+            |_ "Media" ¬ - Archivos multimedia utilizados por la app.
+                       |- ".Statuses" - (Desconocido)
+                       |- "WallPaper" - Fondo de pantalla personalizado para chats
+                       |- "WhatsApp Animated Gifs" ¬ - gifs utilizados
+                                                    |- "Sent" - gifs enviados.
+                                                    |_ "Private" - (desconocido).
+                       |- "WhatsApp Audio" ¬ - Audios recibidos. Formatos .mp3, .amr, .opus.
+                                            |- "Sent" - Audios enviados. Mismos formatos.
+                                            |_ "Private" - (Desconocido).
+                       |- "WhatsApp Documents" ¬ - Documentos recibidos. Principalmente pdf.
+                                                |- "Sent" - Documentos enviados.
+                                                |_ "Private" - (Desconocido).
+                       |- "WhatsApp Images" ¬ - Imágenes recibidas. Formatos .jpg, .jpeg.
+                                    |- "Sent" - Imágenes enviadas. Mismos formatos.
+                                    |_ "Private" - (Desconocido).
+                       |- "WhatsApp Profile Photos" - Imagen de perfil
+                       |- "WhatsApp Stickers" - (Desconocido). Quizás los stickers enviados recibidos.
+                       |- "WhatsApp Video" ¬ - Archivos de video recibidos. Formatos .mp4.
+                                            |- "Sent" - Archivos de video enviados. Mismos formatos.
+                                            |_ "Private" - (Desconocido).
+                       |_ "WhatsApp Voice Notes" ¬ - Notas de voz. No distingue entre enviadas y recibidas.
+                                                  |_ - Múltiples carpetas consecutivas <año+serie>
+
+
+
+
+***
